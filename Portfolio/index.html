@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="#home">MyPortfolio</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hello, I'm <span>Your Name</span></h1>
+        <h2>Student · Developer · Data Science Enthusiast</h2>
+        <p class="hero-copy">I enjoy learning new technologies, solving problems, and building useful projects.</p>
+        <a class="button" href="#projects">View My Work</a>
+      </div>
+    </section>
+
+    <section id="about" class="section reveal">
+      <p class="eyebrow">GET TO KNOW ME</p>
+      <h2>About Me</h2>
+      <p class="section-copy">I am a student interested in software development and data science. I enjoy programming, exploring technology, and turning ideas into practical projects. Replace this paragraph with your own introduction.</p>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <p class="eyebrow">WHAT I WORK WITH</p>
+      <h2>My Skills</h2>
+      <div class="skills-grid">
+        <span class="skill">HTML</span><span class="skill">CSS</span>
+        <span class="skill">JavaScript</span><span class="skill">Java</span>
+        <span class="skill">Python</span><span class="skill">SQL</span>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <p class="eyebrow">SOME THINGS I'VE BUILT</p>
+      <h2>Featured Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <span class="project-number">01</span>
+          <h3>Portfolio Website</h3>
+          <p>A responsive personal website built with HTML, CSS, and JavaScript.</p>
+          <a href="#" aria-label="Add your Portfolio Website project link">Add project link ↗</a>
+        </article>
+        <article class="project-card">
+          <span class="project-number">02</span>
+          <h3>Student Management System</h3>
+          <p>A project concept for managing student information and academic records.</p>
+          <a href="#" aria-label="Add your Student Management System project link">Add project link ↗</a>
+        </article>
+        <article class="project-card">
+          <span class="project-number">03</span>
+          <h3>Data Analysis Project</h3>
+          <p>An example project exploring a dataset with Python and presenting useful insights.</p>
+          <a href="#" aria-label="Add your Data Analysis project link">Add project link ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="resume" class="section resume-section reveal">
+      <p class="eyebrow">EXPERIENCE & EDUCATION</p>
+      <h2>My Resume</h2>
+      <p class="section-copy">Add your resume PDF to this folder and name it <strong>resume.pdf</strong>.</p>
+      <a class="button" href="resume.pdf" download>Download Resume</a>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2>Contact Me</h2>
+      <p class="section-copy">Have a project or opportunity in mind? Feel free to reach out.</p>
+      <div class="contact-links">
+        <a href="mailto:yourmail@example.com">yourmail@example.com</a>
+        <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>© <span id="year"></span> Your Name. All rights reserved.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
