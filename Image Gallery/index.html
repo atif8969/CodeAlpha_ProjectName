@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive image gallery with category filters and a lightbox viewer.">
+  <title>Frame — Image Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Frame home"><span class="brand-mark">F</span> frame<span class="brand-dot">.</span></a>
+    <span class="top-note">A collection of moments</span>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">VISUAL JOURNAL / 2026</p>
+      <h1>See the world<br><em>in frames.</em></h1>
+      <p class="intro-copy">A little inspiration from places, people, and the details in between.</p>
+    </section>
+
+    <section class="gallery-section" aria-label="Photo gallery">
+      <div class="gallery-heading">
+        <div>
+          <p class="eyebrow">THE COLLECTION</p>
+          <h2>Selected photographs <span id="photo-count">12</span></h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filter images">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="nature">Nature</button>
+          <button class="filter-btn" data-filter="architecture">Architecture</button>
+          <button class="filter-btn" data-filter="people">People</button>
+        </div>
+      </div>
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </section>
+  </main>
+
+  <footer><span>FRAME © 2026</span><span>Collect moments, not things.</span></footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="close-btn" id="close-lightbox" aria-label="Close viewer">&times;</button>
+    <button class="nav-btn prev-btn" id="prev-btn" aria-label="Previous image">&#8592;</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-image" src="" alt="">
+      <figcaption><span id="lightbox-title"></span><span id="lightbox-counter"></span></figcaption>
+    </figure>
+    <button class="nav-btn next-btn" id="next-btn" aria-label="Next image">&#8594;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
